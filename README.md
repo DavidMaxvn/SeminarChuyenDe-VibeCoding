@@ -1,4 +1,4 @@
- Phase 0. Tao bo khung Laravel chay duoc
+### Phase 0. Tao bo khung Laravel chay duoc
 Muc tieu:
 - Tao project Laravel 9.
 - Cau hinh `.env`, database, autoload, web entrypoint, artisan.
@@ -20,7 +20,7 @@ Ket qua phase:
 - Da noi database.
 - Da co nen tang de them model, migration, route, controller.
 
- Phase 1. Xay nen tang admin va du lieu san pham
+### Phase 1. Xay nen tang admin va du lieu san pham
 Muc tieu:
 
 - Tao bang `admins`.
@@ -38,3 +38,39 @@ Dau vet hien tai:
 Y nghia:
 - Du an duoc khoi dong theo huong "quan tri truoc, ban hang sau".
 - Day la cach hop ly vi san pham, danh muc, banner, kho phai co truoc khi public site.
+
+### Phase 2. Mo hinh hoa san pham, thuoc tinh, bien the, hinh anh
+
+Muc tieu:
+
+- Khong chi luu ten va gia san pham.
+- Ho tro san pham cha/con, thuoc tinh, gia tri thuoc tinh, anh dai dien, album anh.
+
+Prompt vibe coding goi y:
+
+```text
+Toi can mo hinh san pham cho website ban nong san co the mo rong:
+- san pham cha/con
+- thuoc tinh va gia tri thuoc tinh
+- anh dai dien va nhieu anh phu
+- phan loai theo danh muc
+Hay tao migration, model relation va form admin de quan ly du lieu nay.
+```
+
+Dau vet hien tai:
+
+- `create_products_table`
+- `create_attributes_table`
+- `create_values_table`
+- `add_image_to_products_table`
+- `create_product_images_table`
+- `create_product_attr_config_table`
+- `add_type_to_products_table`
+- `add_is_same_price_to_products_table`
+- `app/Models/Product.php`
+- `app/Http/Controllers/Admin/ProductController.php`
+
+Day la phase rat quan trong vi:
+
+- No quyet dinh cau truc nghiep vu cua du an.
+- Ve sau search, chi tiet san pham, gio hang, order deu phu thuoc vao model nay.
