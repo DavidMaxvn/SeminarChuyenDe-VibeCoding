@@ -55,6 +55,12 @@ class RouteServiceProvider extends ServiceProvider
                 ->namespace($this->namespace)
                 ->group(base_path('routes/vibe_stage_02_admin.php'));
 
+            Route::prefix('vibe/stage-03/storefront')
+                ->name('vibe.stage03.storefront.')
+                ->middleware('web')
+                ->namespace($this->namespace)
+                ->group(base_path('routes/vibe_stage_03_storefront.php'));
+
             Route::middleware('web')
                 ->name('web.')
                 ->namespace($this->namespace)
