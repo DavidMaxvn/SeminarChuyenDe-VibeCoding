@@ -56,6 +56,20 @@ Cong thuc trinh bay nen dung:
 
 Day la "vibe coding co kiem soat", khong phai "nem prompt roi xong".
 
+## 3.1. Prompt khong nen "biet truoc dap an"
+
+Neu chi viet 1 prompt tong quat kieu "hay tao auth, gio hang, order", thi tai lieu se khong thuyet phuc. Trong thuc te, prompt cua nguoi dung thuong di theo dang:
+
+1. Prompt mot phien ban nho nhat co the chay duoc.
+2. Chay thu va kiem thu.
+3. Nhin ra he thong dang thieu gi.
+4. Prompt bo sung rat cu the vao dung cho thieu do.
+5. Lap lai cho den khi tinh nang du manh.
+
+Vi vay, cac prompt trong tung phase cua tai lieu nay chi la "ban tom tat muc tieu". Con neu can mot phien ban sat voi thuc te vibe coding hon, trong do prompt duoc nang do chi tiet dan sau moi lan test, xem them tai lieu:
+
+- `VIBE_PROMPT_EVOLUTION_STAGE_01_04.md`
+
 ## 4. Lo trinh vibe coding hop ly tu dau den hien tai
 
 ### Phase 0. Tao bo khung Laravel chay duoc
