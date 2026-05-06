@@ -43,29 +43,11 @@ class RouteServiceProvider extends ServiceProvider
                 ->namespace($this->namespace)
                 ->group(base_path('routes/api.php'));
 
-            Route::prefix('vibe/stage-01/admin')
-                ->name('vibe.stage01.admin.')
+            Route::prefix('vibe/stage-07/microservices')
+                ->name('vibe.stage07.microservices.')
                 ->middleware('web')
                 ->namespace($this->namespace)
-                ->group(base_path('routes/vibe_stage_01_admin.php'));
-
-            Route::prefix('vibe/stage-02/admin')
-                ->name('vibe.stage02.admin.')
-                ->middleware('web')
-                ->namespace($this->namespace)
-                ->group(base_path('routes/vibe_stage_02_admin.php'));
-
-            Route::prefix('vibe/stage-03/storefront')
-                ->name('vibe.stage03.storefront.')
-                ->middleware('web')
-                ->namespace($this->namespace)
-                ->group(base_path('routes/vibe_stage_03_storefront.php'));
-
-            Route::prefix('vibe/stage-04/account')
-                ->name('vibe.stage04.account.')
-                ->middleware('web')
-                ->namespace($this->namespace)
-                ->group(base_path('routes/vibe_stage_04_account.php'));
+                ->group(base_path('routes/vibe_stage_07_microservices.php'));
 
             Route::middleware('web')
                 ->name('web.')
