@@ -31,7 +31,6 @@ class CartController extends Controller
 
         $productPrice = $product->get()->first()->price ?? null;
         $productQuantity = Product::find($productId)->getQuantityActive() ?? null;
-        $quantityUpdate = $quantity;
 
         if ($quantity < 1 || !is_numeric($quantity) || ($quantityNew != null && $quantityNew <= 0)) {
             return response()->json([
@@ -59,6 +58,8 @@ class CartController extends Controller
             ->where('user_id', $userId)
             ->where('product_id', $productId)
             ->first();
+
+        $quantityUpdate = 0;
 
         if (!empty($cart)) {
             $quantityUpdate = $quantityNew ?? ($cart->quantity + $quantity);
@@ -108,10 +109,10 @@ class CartController extends Controller
                 'created_at' => now(),
                 'updated_at' => now(),
             ]);
-        }
 
-        // Track successful add to cart activity for both new and existing rows.
-        \App\Services\ActivityTracker::trackAddToCart($productId, $quantity);
+            // Track add to cart activity
+            \App\Services\ActivityTracker::trackAddToCart($productId, $quantity);
+        }
 
         return response()->json([
             'success' => true,
@@ -144,8 +145,6 @@ class CartController extends Controller
 
         // Track remove from cart activity
         \App\Services\ActivityTracker::trackRemoveFromCart($productId, $quantity);
-
-        $user->refresh();
 
         return response()->json([
             'success' => true,
